@@ -49,13 +49,13 @@ NeetCode's GitHub integration organizes submissions by topic and problem. Indivi
 <div align="left">
 <pre>
 <img src="assets/folder-open.svg" width="17" height="17" alt="folder"> neetcode-submissions/
-└── <img src="assets/folder-code.svg" width="17" height="17" alt="topic folder"> Data Structures &amp; Algorithms/
+└── <img src="assets/folder.svg" width="17" height="17" alt="topic folder"> Data Structures &amp; Algorithms/
     ├── <img src="assets/folder.svg" width="17" height="17" alt="problem folder"> problem-name/
-    │   ├── <img src="assets/cpp.svg" width="17" height="17" alt="C++ file"> submission-0.cpp
-    │   └── <img src="assets/cpp.svg" width="17" height="17" alt="C++ file"> submission-1.cpp
+    │   ├── <img src="assets/cpp-2.svg" width="17" height="17" alt="C++ file"> submission-0.cpp
+    │   └── <img src="assets/cpp-2.svg" width="17" height="17" alt="C++ file"> submission-1.cpp
     │
     ├── <img src="assets/folder.svg" width="17" height="17" alt="problem folder"> another-problem/
-    │   └── <img src="assets/cpp.svg" width="17" height="17" alt="C++ file"> submission-0.cpp
+    │   └── <img src="assets/cpp-2.svg" width="17" height="17" alt="C++ file"> submission-0.cpp
     └── ...
 </pre>
 </div>
