@@ -5,7 +5,7 @@
 
 ****Ⲙ𝓾𝓱𝓪ⲙⲙ𝓪𝓭 𝓗𝓪𝓼𝓪𝓷 𝓕𝓪𝓻𝓸𝓾𝓴****
 
-**`ChromeElemental944` · NeetCode Username**
+**NeetCode Username:** [`ChromeElemental944`](https://neetcode.io/user/ChromeElemental944?utm_source=chatgpt.com)
 
 *C++ · Algorithms · Data Structures · Problem Solving*
 
